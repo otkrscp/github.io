@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>PDFを本のように表示</title>
+  <style>
+    body {
+      background: #f0f0f0;
+    }
+    #flipbook {
+      width: 800px;
+      height: 600px;
+      margin: 40px auto;
+    }
+    #flipbook img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+  </style>
+</head>
+<body>
+  <h2 style="text-align:center;">本みたいにめくれるPDF</h2>
+  <div id="flipbook">
+    <div><img src="page1.jpg"></div>
+    <div><img src="page2.jpg"></div>
+    <div><img src="page3.jpg"></div>
+    <div><img src="page4.jpg"></div>
+  </div>
+
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <!-- Turn.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/turn.js/4.1.0/turn.min.js"></script>
+
+  <script>
+    $("#flipbook").turn({
+      width: 800,
+      height: 600,
+      autoCenter: true
+    });
+  </script>
+</body>
+</html>
