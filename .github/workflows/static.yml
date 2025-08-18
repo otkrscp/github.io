@@ -20,7 +20,7 @@ permissions:
 concurrency:
   group: "pages"
   cancel-in-progress: false
-
+  
 jobs:
   # Single deploy job since we're just deploying
   deploy:
@@ -41,3 +41,6 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        
+title: Octocat's homepage
+description: Bookmark this to keep an eye on my project updates!
